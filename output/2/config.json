@@ -1,0 +1,1 @@
+{"num_steps": 100, "n_clients": 25, "n_baz": 0, "n_classes_per_client": 10, "aggregation": "median", "attack": "sign_flip"}
